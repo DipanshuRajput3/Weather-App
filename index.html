@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather App</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Merriweather+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="wrapper">
+        <h1>Weather Dashboard</h1>
+        
+        <div class="tab-container">
+            <div class="tab current-tab" data-tab="current">Current</div>
+            <div class="tab" data-tab="search">Search</div>
+        </div>
+
+        <div class="weather-container">
+            <!-- Grant Location Access -->
+            <div class="grant-location-container">
+                <img src="location.png" alt="location icon">
+                <p>Grant Location Access</p>
+                <p>Allow this app to use your location to show weather</p>
+                <button class="btn" id="grant-access-btn">Grant Access</button>
+            </div>
+
+            <!-- Loading Screen -->
+            <div class="loading-container">
+                <img src="loading.gif" alt="loading icon">
+                <p>Loading...</p>
+            </div>
+
+            <!-- User Info -->
+            <div class="user-info-container">
+                <div class="name">
+                    <img src="location.png" alt="location icon">
+                    <p>New York</p>
+                </div>
+                <p class="weather-desc">Cloudy</p>
+                <img class="weather-icon" src="cloud.png" alt="weather icon">
+                <p data-temp>25°C</p>
+
+                <div class="parameter-container">
+                    <div class="parameter">
+                        <img src="wind.png" alt="wind icon">
+                        <p>Wind Speed</p>
+                        <p data-wind>5.6 km/h</p>
+                    </div>
+                    <div class="parameter">
+                        <img src="humidity.png" alt="humidity icon">
+                        <p>Humidity</p>
+                        <p data-humidity>78%</p>
+                    </div>
+                    <div class="parameter">
+                        <img src="cloud.png" alt="cloud icon">
+                        <p>Clouds</p>
+                        <p data-clouds>40%</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Search Form -->
+            <div class="form-container">
+                <input type="text" id="search-input" placeholder="Search for city...">
+                <button class="btn" id="search-btn">
+                    <img src="search.png" alt="search icon">
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
